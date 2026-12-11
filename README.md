@@ -101,10 +101,6 @@ flowchart TB
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=AmjadAzward&no-bg=true&no-frame=true&column=4&title_color=2EC4B6&text_color=ffffff&icon_color=2EC4B6" alt="GitHub trophies" />
-
-<br/>
-
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=AmjadAzward&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=0F2027&title_color=2EC4B6&icon_color=2EC4B6&text_color=ffffff" alt="GitHub stats" />
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AmjadAzward&layout=donut&hide_border=true&bg_color=0F2027&title_color=2EC4B6&text_color=ffffff" alt="Top languages" />
 
@@ -113,15 +109,6 @@ flowchart TB
 <img src="https://streak-stats.demolab.com?user=AmjadAzward&hide_border=true&background=0F2027&ring=2EC4B6&fire=2EC4B6&currStreakLabel=2EC4B6&sideLabels=ffffff&dates=98C1D9&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
 
 </div>
-
-<details>
-<summary><b>🐍 <code>snake.game()</code> — it's eating my contributions</b></summary>
-<br/>
-<div align="center">
-<img src="https://raw.githubusercontent.com/AmjadAzward/AmjadAzward/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
-<sub><i>regenerated daily via GitHub Actions</i></sub>
-</div>
-</details>
 
 <br/>
 
