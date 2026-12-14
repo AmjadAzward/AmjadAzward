@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B1220,50:0F2A3A,100:115E59&height=240&section=header&text=Amjad%20Azward&fontSize=65&fontColor=F5D99B&fontAlignY=40&desc=I%20make%20data%20confess.&descSize=18&descAlignY=62&animation=twinkling" width="100%" alt="Amjad Azward" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B1220,50:0F2A3A,100:115E59&height=240&section=header&text=Amjad%20Azward&fontSize=65&fontColor=99F6E4&fontAlignY=40&desc=I%20make%20data%20confess.&descSize=18&descAlignY=62&animation=twinkling" width="100%" alt="Amjad Azward" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=800&color=2DD4BF&center=true&vCenter=true&width=650&lines=%3E+loading+dataset...+done.;%3E+cleaning+noise...+done.;%3E+training+model...+done.;%3E+building+intelligence...;%3E+status%3A+OPEN+TO+WORK" alt="Typing animation" />
 
@@ -9,7 +9,7 @@
 <img src="https://komarev.com/ghpvc/?username=AmjadAzward&style=for-the-badge&color=2DD4BF&label=PROFILE+VIEWS" />
 
 <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-2DD4BF?style=for-the-badge&labelColor=0B1220" />
-<img src="https://img.shields.io/badge/FOCUS-DATA%20SCIENCE-F5D99B?style=for-the-badge&labelColor=0B1220" />
+<img src="https://img.shields.io/badge/FOCUS-DATA%20SCIENCE-99F6E4?style=for-the-badge&labelColor=0B1220" />
 <img src="https://img.shields.io/badge/BASE-SRI%20LANKA-2DD4BF?style=for-the-badge&labelColor=0B1220" />
 
 <br/><br/>
@@ -50,8 +50,8 @@ True
 | Experiment | Focus | Status |
 |:---|:---|:---:|
 | **AI Agent Lab** | Intelligent automation | ![](https://img.shields.io/badge/Running-2DD4BF?style=flat-square&labelColor=0B1220) |
-| **ANOVA in R & SAS** | Statistical analysis | ![](https://img.shields.io/badge/Completed-F5D99B?style=flat-square&labelColor=0B1220) |
-| **Semantic Network** | Knowledge graphs | ![](https://img.shields.io/badge/Modeled-F5D99B?style=flat-square&labelColor=0B1220) |
+| **ANOVA in R & SAS** | Statistical analysis | ![](https://img.shields.io/badge/Completed-99F6E4?style=flat-square&labelColor=0B1220) |
+| **Semantic Network** | Knowledge graphs | ![](https://img.shields.io/badge/Modeled-99F6E4?style=flat-square&labelColor=0B1220) |
 | **IEEE SB Design** | Creative communication | ![](https://img.shields.io/badge/Active-2DD4BF?style=flat-square&labelColor=0B1220) |
 
 <br/>
@@ -74,7 +74,7 @@ AI Agents          ███████████               11%
 ## 🔁 `pipeline.run()`
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0F2A3A','primaryTextColor':'#F5D99B','primaryBorderColor':'#2DD4BF','secondaryColor':'#0F2A3A','tertiaryColor':'#0B1220','lineColor':'#2DD4BF','textColor':'#94A3B8','edgeLabelBackground':'#0B1220','fontFamily':'monospace'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0F2A3A','primaryTextColor':'#99F6E4','primaryBorderColor':'#2DD4BF','secondaryColor':'#0F2A3A','tertiaryColor':'#0B1220','lineColor':'#2DD4BF','textColor':'#94A3B8','edgeLabelBackground':'#0B1220','fontFamily':'monospace'}}}%%
 flowchart LR
     A[(Data)] --> B[Explore]
     B --> C[Process]
@@ -90,91 +90,56 @@ flowchart LR
 
 <div align="center">
 
-**Languages**<br/>
-<img src="https://img.shields.io/badge/Python-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/R-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/TypeScript-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/JavaScript-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Java-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/C-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/C%23-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/PHP-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Dart-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-0F2A3A?style=flat-square" />
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py,r,ts,js,java,c,cs,php,dart,rust&theme=dark&perline=10" />
 
 <br/><br/>
 
-**Data Science & Machine Learning**<br/>
-<img src="https://img.shields.io/badge/scikit--learn-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/PyTorch-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/TensorFlow-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/OpenCV-0F2A3A?style=flat-square" />
+**Data Science & Machine Learning**
+
+<img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv&theme=dark" />
 
 <br/><br/>
 
-**Frontend & Mobile**<br/>
-<img src="https://img.shields.io/badge/HTML-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/CSS-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Tailwind-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Vite-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/React-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Next.js-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Flutter-0F2A3A?style=flat-square" />
+**Frontend & Mobile**
+
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,vite,react,nextjs,flutter&theme=dark" />
 
 <br/><br/>
 
-**Backend & APIs**<br/>
-<img src="https://img.shields.io/badge/Node.js-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Laravel-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Flask-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/FastAPI-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Spring-0F2A3A?style=flat-square" />
+**Backend & APIs**
+
+<img src="https://skillicons.dev/icons?i=nodejs,laravel,flask,fastapi,spring&theme=dark" />
 
 <br/><br/>
 
-**Databases**<br/>
-<img src="https://img.shields.io/badge/MySQL-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/PostgreSQL-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/SQLite-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/MongoDB-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Firebase-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Supabase-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Prisma-0F2A3A?style=flat-square" />
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,firebase,supabase,prisma&theme=dark" />
 
 <br/><br/>
 
-**Cloud & DevOps**<br/>
-<img src="https://img.shields.io/badge/AWS-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Azure-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Vercel-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Docker-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Kubernetes-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Linux-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Bash-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/PowerShell-0F2A3A?style=flat-square" />
+**Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=aws,azure,vercel,docker,kubernetes,githubactions,linux,bash,powershell&theme=dark" />
 
 <br/><br/>
 
-**Development & Design**<br/>
-<img src="https://img.shields.io/badge/Git-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/GitHub-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/VS%20Code-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/IntelliJ%20IDEA-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Android%20Studio-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Postman-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Figma-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Notion-0F2A3A?style=flat-square" />
+**Development & Design**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,androidstudio,postman,figma,notion&theme=dark" />
 
 <br/><br/>
 
-**Analytics & Additional Tools**<br/>
-<img src="https://img.shields.io/badge/Power%20BI-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/SAS-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Apache%20Hop-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/n8n-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Streamlit-0F2A3A?style=flat-square" />
-<img src="https://img.shields.io/badge/Apache%20Flink-0F2A3A?style=flat-square" />
+**Analytics & Additional Tools**
+
+<img src="https://img.shields.io/badge/Power%20BI-0F2A3A?style=for-the-badge&logo=powerbi&logoColor=2DD4BF" />
+<img src="https://img.shields.io/badge/SAS-0F2A3A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Apache%20Hop-0F2A3A?style=for-the-badge&logo=apache&logoColor=2DD4BF" />
+<img src="https://img.shields.io/badge/n8n-0F2A3A?style=for-the-badge&logo=n8n&logoColor=2DD4BF" />
+<img src="https://img.shields.io/badge/Streamlit-0F2A3A?style=for-the-badge&logo=streamlit&logoColor=2DD4BF" />
+<img src="https://img.shields.io/badge/Apache%20Flink-0F2A3A?style=for-the-badge&logo=apacheflink&logoColor=2DD4BF" />
 
 </div>
 
@@ -184,13 +149,13 @@ flowchart LR
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=AmjadAzward&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=0B1220&title_color=F5D99B&icon_color=2DD4BF&text_color=E2E8F0&ring_color=2DD4BF" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=AmjadAzward&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=0B1220&title_color=99F6E4&icon_color=2DD4BF&text_color=E2E8F0&ring_color=2DD4BF" />
 
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AmjadAzward&layout=donut&hide_border=true&bg_color=0B1220&title_color=F5D99B&text_color=E2E8F0" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AmjadAzward&layout=donut&hide_border=true&bg_color=0B1220&title_color=99F6E4&text_color=E2E8F0" />
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=AmjadAzward&hide_border=true&background=0B1220&ring=2DD4BF&fire=F5D99B&currStreakLabel=F5D99B&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=F5D99B&sideNums=E2E8F0" />
+<img width="80%" src="https://streak-stats.demolab.com?user=AmjadAzward&hide_border=true&background=0B1220&ring=2DD4BF&fire=99F6E4&currStreakLabel=99F6E4&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=99F6E4&sideNums=E2E8F0" />
 
 </div>
 
@@ -218,7 +183,7 @@ Conclusion: Keep exploring.
 <br/>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'pie1':'#2DD4BF','pie2':'#F5D99B','pie3':'#7DD3C8','pie4':'#94A3B8','pie5':'#E8C77A','pieSectionTextColor':'#0B1220','pieTitleTextColor':'#64748B','pieLegendTextColor':'#64748B','pieStrokeColor':'#0B1220','pieOuterStrokeColor':'#0F2A3A','fontFamily':'monospace'}}}%%
+%%{init: {'theme':'base','themeVariables':{'pie1':'#2DD4BF','pie2':'#99F6E4','pie3':'#7DD3C8','pie4':'#94A3B8','pie5':'#38BDF8','pieSectionTextColor':'#0B1220','pieTitleTextColor':'#64748B','pieLegendTextColor':'#64748B','pieStrokeColor':'#0B1220','pieOuterStrokeColor':'#0F2A3A','fontFamily':'monospace'}}}%%
 pie showData
     title A typical day
     "Exploring data" : 30
@@ -285,7 +250,7 @@ facts = [
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1000&color=F5D99B&center=true&vCenter=true&width=600&lines=Stay+curious.+Keep+building.;Let+the+data+speak.;%3E+session+terminated." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1000&color=99F6E4&center=true&vCenter=true&width=600&lines=Stay+curious.+Keep+building.;Let+the+data+speak.;%3E+session+terminated." />
 
 </div>
 
